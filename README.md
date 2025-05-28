@@ -1,5 +1,6 @@
 <h1 align="center">👋 Hello, I'm Jagriti Jha</h1>
 <h3 align="center">Crafting Code & Exploring Software Realms with a Dash of Fun!</h3>
+<img src="https://64.media.tumblr.com/2d0af9c90d1b1107313cc20bda01548a/tumblr_outwxnanpp1u79o2lo1_1280.gif" align="right" alt="Coding" width="400" >
 
 Exploring Flutter, intent on enriching education through tech advancements.
 
